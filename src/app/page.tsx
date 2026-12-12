@@ -1,9 +1,6 @@
 export default function Home() {
   return (
-    <main
-      id="main"
-      className="mx-auto w-full max-w-5xl px-5 py-24 sm:px-8"
-    >
+    <div className="mx-auto w-full max-w-5xl px-5 py-24 sm:px-8">
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
         Software Developer
       </p>
@@ -14,6 +11,6 @@ export default function Home() {
         Final-year B.Tech CSE student at IEM Kolkata. I build responsive
         full-stack web applications with React, Node, and Java.
       </p>
-    </main>
+    </div>
   );
 }
