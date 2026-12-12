@@ -37,6 +37,7 @@ export default function ContactPage() {
           href="https://web3forms.com/privacy"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Web3Forms privacy policy (opens in a new tab)"
           className="underline underline-offset-2 hover:text-foreground"
         >
           privacy policy

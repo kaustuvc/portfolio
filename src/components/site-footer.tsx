@@ -21,6 +21,7 @@ export function SiteFooter() {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${link.label} (opens in a new tab)`}
               className="inline-flex min-h-11 items-center transition-colors hover:text-foreground"
             >
               {link.label}

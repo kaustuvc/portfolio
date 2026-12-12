@@ -40,6 +40,7 @@ export default function AboutPage() {
           href={profile.links.github}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="GitHub profile (opens in a new tab)"
           className="inline-flex min-h-11 items-center gap-1 px-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           GitHub
@@ -49,6 +50,7 @@ export default function AboutPage() {
           href={profile.links.linkedin}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn profile (opens in a new tab)"
           className="inline-flex min-h-11 items-center gap-1 px-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           LinkedIn

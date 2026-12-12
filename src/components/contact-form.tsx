@@ -46,6 +46,7 @@ function ConfigurationNotice() {
           href={profile.links.linkedin}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn profile (opens in a new tab)"
           className="font-medium text-foreground underline underline-offset-4"
         >
           LinkedIn
@@ -275,6 +276,7 @@ function ContactFormFields({
             href={profile.links.linkedin}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="LinkedIn profile (opens in a new tab)"
             className="font-medium underline underline-offset-4"
           >
             LinkedIn

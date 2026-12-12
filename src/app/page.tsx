@@ -58,6 +58,7 @@ export default function Home() {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${link.label} profile (opens in a new tab)`}
               className="inline-flex min-h-11 items-center gap-1 px-3 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               {link.label}
@@ -70,7 +71,7 @@ export default function Home() {
       <section
         id="work"
         aria-labelledby="work-heading"
-        className="border-t py-14 sm:py-16"
+        className="scroll-mt-20 border-t py-14 sm:py-16"
       >
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
           <h2

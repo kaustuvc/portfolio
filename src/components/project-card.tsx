@@ -19,7 +19,7 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
         <div className="flex items-start justify-between gap-3">
           <CardTitle
             role="heading"
-            aria-level={3}
+            aria-level={detailed ? 2 : 3}
             className="text-base font-semibold leading-snug"
           >
             {project.title}
