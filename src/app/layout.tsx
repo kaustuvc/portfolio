@@ -15,7 +15,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+
 export const metadata: Metadata = {
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: "Kaustuv Chatterjee — Software Developer",
   description:
     "Final-year B.Tech CSE student at IEM Kolkata building responsive full-stack web applications with React, Node, and Java.",

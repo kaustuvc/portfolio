@@ -2,9 +2,20 @@
 
 ## Project state
 
-- Early-stage personal portfolio. The repo has **no stack, code, or commits yet**: `package.json`, `README.md`, and all `docs/`/`development/` files are empty; `src/` and `tests/` are empty directories.
-- Do not assume a framework or invent build/lint/test commands. When you introduce tooling, add real scripts to `package.json` and verify them before documenting them here.
-- Remote is `github.com/kaustuvc/portfolio` (branch `main`).
+- Recruiter-first portfolio built with Next.js 16 (App Router), TypeScript
+  strict mode, and static export (`output: "export"`). Tailwind CSS v4 and
+  shadcn/ui (`radix-nova` preset), `next-themes`, `lucide-react`, and Web3Forms
+  for the contact form. Tests use Vitest and React Testing Library.
+- App code lives in `src/`; tests are colocated as `*.test.ts(x)`. There is no
+  separate `tests/` directory.
+- Verified commands: `npm run dev`, `npm run build`, `npm run lint`,
+  `npm run typecheck`, `npm run test`, `npm run test:watch`, `npm run preview`.
+  Run the first four before claiming work is complete.
+- Contact delivery needs `NEXT_PUBLIC_WEB3FORMS_KEY` (see `.env.example`);
+  without it `/contact` renders a configuration notice. Never commit
+  `.env.local`.
+- Remote is `github.com/kaustuvc/portfolio` (branch `main`); v1 development
+  happens on `feat/portfolio-v1`.
 
 ## Workflow documents
 
@@ -12,7 +23,9 @@ The project tracks work in markdown, not in an issue tracker:
 
 - `docs/SPEC.md` — product/requirements spec
 - `docs/ARCHITECTURE.md` — architecture and key decisions
-- `development/PLAN.md` — implementation plan
+- `docs/superpowers/specs/2026-12-12-portfolio-design.md` — approved design
+- `docs/superpowers/plans/2026-12-12-portfolio.md` — detailed implementation plan
+- `development/PLAN.md` — implementation plan summary and status
 - `development/TASKS.md` — task checklist
 - `development/HANDOVER.md` — session handover template; **gitignored and local-only**. Fill in current state and "Next Immediate Action" before ending substantial work.
 
@@ -21,12 +34,13 @@ Keep these files in sync with the code; they are the intended record of decision
 ## Tooling
 
 - `.opencode/` contains vendored OpenCode skills/commands. Frontend design work is covered by the `impeccable` skill (`.opencode/skills/impeccable/`).
-- On Windows, invoke it as `.opencode/skills/impeccable/scripts/impeccable.cmd`; the skill's `Setup` section also expects `PRODUCT.md` / `DESIGN.md` to exist once UI work starts.
+- On Windows, invoke it as `.opencode/skills/impeccable/scripts/impeccable.cmd`. The v1 UI was built from the approved design spec instead of `PRODUCT.md` / `DESIGN.md`; keep `docs/superpowers/specs/` as the design source of truth unless those files are introduced.
 - `opencode.jsonc` configures the superpowers plugin. It is gitignored, so don't treat it as shared config or commit it.
 
 ## Git quirk
 
-`.gitignore` currently ignores `opencode.jsonc` and `HANDOVER.md`. Leave them untracked unless the user asks otherwise.
+`.gitignore` ignores `opencode.jsonc`, `HANDOVER.md`, and `.superpowers/` (the
+local execution ledger). Leave them untracked unless the user asks otherwise.
 
 ## Environment
 
